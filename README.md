@@ -1,41 +1,35 @@
 <div align="center">
+<img src="assets/industrial/hero.gif" width="800" alt="Lakshay Singh — software engineer, backend engineering, systems and applied AI. Animated industrial district." />
 
-<img src="assets/pixel-workshop/world-intro.svg" width="800" alt="Lakshay Singh — Software Engineer · Backend Development · Systems Integration · Applied AI" />
+[LinkedIn](https://www.linkedin.com/in/lakshay-singh-2a7755276/) · [Public PRs](https://github.com/pulls?q=is%3Apr+author%3AMrStark65) · [Repositories](https://github.com/MrStark65?tab=repositories)
 
-<a href="https://www.linkedin.com/in/lakshay-singh-2a7755276/"><img src="assets/pixel-workshop/nav-linkedin.svg" width="248" alt="LINKEDIN" /></a>
-<a href="https://github.com/pulls?q=is%3Apr+author%3AMrStark65"><img src="assets/pixel-workshop/nav-prs.svg" width="248" alt="PUBLIC PRS" /></a>
-<a href="https://github.com/MrStark65?tab=repositories"><img src="assets/pixel-workshop/nav-repos.svg" width="248" alt="REPOSITORIES" /></a>
+<img src="assets/industrial/experience.png" width="800" alt="NEC India, Delhi Safe City Project: backend reliability, systems integration, production face attendance and infrastructure automation. ERSS live validation pending." />
+<img src="assets/industrial/toolkit.png" width="800" alt="Python, FastAPI, C#, .NET, SQL, PostgreSQL, Git, GitHub, Linux, PyTorch, pandas and NumPy." />
+<img src="assets/industrial/projects-heading.png" width="800" alt="Public projects" />
 
-<img src="assets/pixel-workshop/world-experience.svg" width="800" alt="NEC India / Delhi Safe City: ERSS backend, enterprise integrations, production face attendance and infrastructure automation. ERSS live incident processing and failover validation pending." />
-<img src="assets/pixel-workshop/world-toolkit.svg" width="800" alt="Python, FastAPI, C#, .NET, SQL, PostgreSQL, Git, GitHub, Linux, PyTorch, pandas, NumPy and engineering tools" />
-<img src="assets/pixel-workshop/world-lab.svg" width="800" alt="Chapter 03 — selected public projects" />
-<a href="https://github.com/MrStark65/AI-Powered-Invoice-Extractor"><img src="assets/pixel-workshop/card-invoice.svg" width="800" alt="AI-Powered Invoice Extractor — Document extraction and structured-data workflows. Python / AI / document processing" /></a>
-<a href="https://github.com/MrStark65/ai-minesweeper"><img src="assets/pixel-workshop/card-mines.svg" width="800" alt="AI Minesweeper — Reasoning, constraint solving and game logic. Algorithms / problem solving" /></a>
-<a href="https://github.com/MrStark65/Face-Emotion-Detection"><img src="assets/pixel-workshop/card-emotion.svg" width="800" alt="Face Emotion Detection — Computer vision and facial-expression recognition. Computer vision / machine learning" /></a>
-<a href="https://github.com/MrStark65/movie_recommended_system"><img src="assets/pixel-workshop/card-movie.svg" width="800" alt="Movie Recommendation System — Data-driven recommendations and ML experiments. Python / machine learning" /></a>
-<img src="assets/pixel-workshop/world-community.svg" width="800" alt="Chapter 04 — open source" />
-<a href="https://github.com/inventree/InvenTree/pull/13446"><img src="assets/pixel-workshop/card-inventree.svg" width="800" alt="InvenTree  /  PR #13446 — Fix report and label template model type choices after database recovery.  /  MERGED" /></a>
-<a href="https://github.com/fossasia/voxbento/pull/1543"><img src="assets/pixel-workshop/card-voxbento.svg" width="800" alt="FOSSASIA / VoxBento  /  PR #1543 — Isolate booth deletion route tests from live MediaMTX requests.  /  MERGED" /></a>
-<img src="assets/pixel-workshop/world-notes.svg" width="800" alt="Chapter 05 — education and engineering principles. BCA graduate, pursuing MCA in AI/ML, preparing for GSoC 2027." />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MrStark65&amp;bg_color=293d36&amp;color=f4e4c6&amp;line=89a86c&amp;point=efb96a&amp;hide_border=true&amp;area=true" width="800" alt="GitHub activity graph based on public activity" />
+<a href="https://github.com/MrStark65/AI-Powered-Invoice-Extractor"><img src="assets/industrial/invoice.png" width="390" alt="AI-Powered Invoice Extractor" /></a>
+<a href="https://github.com/MrStark65/ai-minesweeper"><img src="assets/industrial/minesweeper.png" width="390" alt="AI Minesweeper" /></a>
+<a href="https://github.com/MrStark65/Face-Emotion-Detection"><img src="assets/industrial/emotion.png" width="390" alt="Face Emotion Detection" /></a>
+<a href="https://github.com/MrStark65/movie_recommended_system"><img src="assets/industrial/movies.png" width="390" alt="Movie Recommendation System" /></a>
 
+<img src="assets/industrial/oss-heading.png" width="800" alt="Merged open-source contributions" />
+
+<a href="https://github.com/inventree/InvenTree/pull/13446"><img src="assets/industrial/inventree.png" width="800" alt="InvenTree #13446: Fix report and label template model type choices after database recovery" /></a>
+<a href="https://github.com/fossasia/voxbento/pull/1543"><img src="assets/industrial/voxbento.png" width="800" alt="VoxBento #1543: Isolate booth deletion route tests from live MediaMTX requests" /></a>
+
+<img src="assets/industrial/notes.png" width="800" alt="BCA graduate, pursuing MCA in AI/ML, preparing for GSoC 2027." />
+
+<a href="https://github.com/MrStark65"><img src="https://github-readme-activity-graph.vercel.app/graph?username=MrStark65&amp;bg_color=172527&amp;color=e9d6b1&amp;line=73b6a7&amp;point=f0b66e&amp;hide_border=true&amp;area=true" width="800" alt="Public contribution activity graph" /></a>
 </div>
 
-<details><summary>Accessible text version / project notes</summary>
+<details><summary>Accessible profile text</summary>
 
-Lakshay Singh — Software Engineer. Backend development, systems integration and applied AI.
+**Lakshay Singh — Software Engineer.** Backend services, systems integration, automation and applied AI.
 
-**NEC India — Delhi Safe City Project:** ERSS integration platform, Windows worker service, durable queues, retries, idempotency, health checks and diagnostics. Genetec Mission Control, WebSDK and CAD. Production face attendance with liveness verification, administration and offline synchronization. Python network audits, Excel reporting and browser-driven camera configuration. ERSS live incident processing and end-to-end failover validation remain pending. Confidential details and workplace source code are omitted.
+**NEC India — Delhi Safe City Project:** ERSS integration platform, Windows worker services, retries, durable queues and diagnostics; Genetec Mission Control, WebSDK and CAD; production face attendance with liveness verification; Python network audits and camera configuration automation. ERSS live incident processing and end-to-end failover validation remain pending. Sensitive workplace details are omitted.
 
-**Skills:** Python, FastAPI, C#, .NET, REST APIs, Pydantic, SignalR, Windows Services, PostgreSQL, SQL Server, pandas, NumPy, PyTorch, scikit-learn, Hugging Face, LLM applications, LangChain, LangGraph, Git, Linux, PowerShell, Playwright and integration testing.
+**Technical toolkit:** Python, FastAPI, C#, .NET, SQL, PostgreSQL, Git, GitHub, Linux, PyTorch, pandas, NumPy.
 
-- [AI-Powered Invoice Extractor](https://github.com/MrStark65/AI-Powered-Invoice-Extractor): Document extraction and structured-data workflows. Python / AI / document processing
-- [AI Minesweeper](https://github.com/MrStark65/ai-minesweeper): Reasoning, constraint solving and game logic. Algorithms / problem solving
-- [Face Emotion Detection](https://github.com/MrStark65/Face-Emotion-Detection): Computer vision and facial-expression recognition. Computer vision / machine learning
-- [Movie Recommendation System](https://github.com/MrStark65/movie_recommended_system): Data-driven recommendations and ML experiments. Python / machine learning
-- [InvenTree  /  PR #13446](https://github.com/inventree/InvenTree/pull/13446): Fix report and label template model type choices after database recovery.  /  MERGED
-- [FOSSASIA / VoxBento  /  PR #1543](https://github.com/fossasia/voxbento/pull/1543): Isolate booth deletion route tests from live MediaMTX requests.  /  MERGED
-
-BCA graduate; pursuing MCA in AI/ML; preparing for GSoC 2027.
+**Education and focus:** BCA graduate, pursuing MCA in AI/ML; GSoC 2027 preparation and sustained open-source contribution.
 
 </details>
