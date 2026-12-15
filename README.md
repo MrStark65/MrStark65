@@ -1,203 +1,85 @@
 <div align="center">
 
-<img src="assets/header.gif" width="760" alt="Lakshay Singh — animated introduction" />
+<img src="assets/pixel-workshop/hero.svg" width="800" alt="Lakshay Singh — a detailed pixel-art developer workshop at dusk" />
 
 # Lakshay Singh
 
-### Backend Development · Systems Integration · Applied AI
+**Software Engineer · Backend Development · Systems Integration · Applied AI**
 
-**Developer Apprentice at NEC India** · Building dependable software, APIs, and automation.
+I build dependable software, automate repetitive work, and contribute to open source.
 
-[![GitHub](https://img.shields.io/badge/GitHub-MrStark65-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MrStark65)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lakshay-singh-2a7755276/)
-[![Open Source](https://img.shields.io/badge/Open_Source-Public_PRs-3B82F6?style=for-the-badge&logo=git&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3AMrStark65)
+[LinkedIn](https://www.linkedin.com/in/lakshay-singh-2a7755276/) · [Public pull requests](https://github.com/pulls?q=is%3Apr+author%3AMrStark65) · [Repositories](https://github.com/MrStark65?tab=repositories)
 
 </div>
 
----
+## 01 / The city — engineering experience
 
-## About me
+<img src="assets/pixel-workshop/experience.svg" width="800" alt="A pixel-art city skyline and engineering control room" />
 
-I work on **backend systems, enterprise integrations, infrastructure automation, and AI-enabled applications**. My engineering interests are **reliable services, clear APIs, fault recovery, operational monitoring, and practical machine learning**.
+**NEC India · Delhi Safe City Project**
 
-- **Currently:** Developer Apprentice at **NEC India**, working on the Delhi Safe City Project
-- **Core strengths:** Python, FastAPI, SQL, C#/.NET, integrations, automation
-- **Exploring:** LLM applications, retrieval-augmented generation, open-source backend engineering
-- **Next milestone:** Meaningful open-source contributions and **GSoC 2027** preparation
+My work spans backend services, enterprise integrations, operational automation, and applied computer vision.
 
-## Engineering experience
+| Area | Engineering work |
+| --- | --- |
+| Backend & reliability | ERSS integration platform, Windows worker service, durable queuing, retries, idempotency, health checks and diagnostics. |
+| Systems integration | Genetec Mission Control, WebSDK, CAD and service connectivity. |
+| Face attendance | Production-deployed face check-in/out application with liveness verification, administration and offline synchronization. |
+| Infrastructure automation | Python-based network audits, Excel reporting and browser-driven camera configuration. |
 
-**NEC India | Developer Apprentice | Delhi Safe City Project**
+The ERSS development dashboard and worker service are operational; live incident processing and end-to-end failover validation remain pending. Workplace source code and sensitive infrastructure details are not published here.
 
-<table>
-<tr>
-<td valign="top" width="50%">
+## 02 / The workshop — technical toolkit
 
-**Integration platform & backend services**
+<img src="assets/pixel-workshop/toolkit.svg" width="800" alt="Custom pixel-art technology icons for Python, FastAPI, C sharp, .NET, SQL, PostgreSQL, Git, GitHub, Linux, PyTorch, pandas and NumPy" />
 
-- Designed and developed a separate **ERSS integration platform**
-- Created an **IIS operations dashboard** and **Windows worker service**
-- Worked on **durable incident queuing, retries, idempotency, health checks, and diagnostics**
-- Implemented worker leadership and designed active/standby failover
+**Backend:** Python · FastAPI · C# · .NET · REST APIs · Pydantic · SignalR · Windows Services
 
-</td>
-<td valign="top" width="50%">
+**Data:** PostgreSQL · SQL Server · pandas · NumPy
 
-**Enterprise integrations**
+**Applied AI:** PyTorch · scikit-learn · Hugging Face · LLM applications · LangChain · LangGraph
 
-- Worked with **Genetec Mission Control, WebSDK, CAD**, and related integration workflows
-- Built and tested connectivity and service-integration paths
-- Focused on monitoring, error handling, and operational visibility
+**Engineering tools:** Git · GitHub · Linux · PowerShell · Playwright · Integration testing
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+## 03 / The lab — selected public projects
 
-**Face Attendance System**
+<img src="assets/pixel-workshop/projects.svg" width="800" alt="A pixel-art laboratory with servers and illuminated computer screens" />
 
-- Designed and developed a **production-deployed** application
-- Face-based check-in/out and liveness verification
-- Employee administration, shift/leave workflows, offline synchronization, and reporting
+| Project | What it explores |
+| --- | --- |
+| [AI-Powered Invoice Extractor](https://github.com/MrStark65/AI-Powered-Invoice-Extractor) | Document extraction and structured-data workflows |
+| [AI Minesweeper](https://github.com/MrStark65/ai-minesweeper) | Reasoning, constraint solving and game logic |
+| [Face Emotion Detection](https://github.com/MrStark65/Face-Emotion-Detection) | Computer vision and facial-expression recognition |
+| [Movie Recommendation System](https://github.com/MrStark65/movie_recommended_system) | Data-driven recommendations and ML experiments |
 
-</td>
-<td valign="top">
+## 04 / The town — open source
 
-**Infrastructure & camera automation**
+<img src="assets/pixel-workshop/community.svg" width="800" alt="A warm pixel-art community marketplace" />
 
-- Python-based **network/switch audits**, configuration checks, and structured Excel reporting
-- Device connectivity troubleshooting and validation
-- Browser-driven camera configuration automation using **Playwright**
+Two merged contributions that reflect how I like to work: reproduce the issue, understand the failure, make a focused fix, and test it.
 
-</td>
-</tr>
-</table>
+| Project | Merged contribution |
+| --- | --- |
+| InvenTree | [#13446 — Fix report and label template model type choices after database recovery](https://github.com/inventree/InvenTree/pull/13446) |
+| FOSSASIA / VoxBento | [#1543 — Isolate booth deletion route tests from live MediaMTX requests](https://github.com/fossasia/voxbento/pull/1543) |
 
-> **Project maturity:** The ERSS development dashboard, worker service, health endpoints and worker leadership are operational. Live incident processing and end-to-end failover validation remain pending; this is **not** described as a completed production rollout.
+**Next milestone:** GSoC 2027 preparation, with a focus on backend reliability and sustained open-source contributions.
 
-<details>
-<summary><b>Visual: how I think about reliable integrations</b></summary>
+[Browse all my public PRs](https://github.com/pulls?q=is%3Apr+author%3AMrStark65)
 
-```mermaid
-flowchart LR
-    A["Incoming event"] --> B["Validate & normalize"]
-    B --> C["Durable processing"]
-    C --> D{"Outcome"}
-    D -->|Success| E["Record result"]
-    D -->|Transient error| F["Retry policy"]
-    F --> C
-    D -->|Terminal error| G["Diagnostics & alert"]
-    E --> H["Monitoring"]
-    G --> H
-```
+## 05 / Field notes — activity & learning
 
-*Conceptual engineering pattern — not an internal system diagram.*
-
-</details>
-
-## Technical toolkit
+<img src="assets/pixel-workshop/activity.svg" width="800" alt="A pixel-art terminal with decorative activity lights, not actual contribution statistics" />
 
 <div align="center">
 
-**Languages & backend**
-
-<img src="https://skillicons.dev/icons?i=python,cs,dotnet,fastapi&theme=dark" alt="Python, C sharp, .NET, FastAPI" />
-
-`REST APIs` · `Pydantic` · `Uvicorn` · `Windows Services` · `SignalR`
-
-**Databases & data**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="45" alt="PostgreSQL" />&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="45" alt="Microsoft SQL Server" />&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="45" alt="pandas" />&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="45" alt="NumPy" />
-
-**Machine learning & LLM development**
-
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" alt="PyTorch and scikit-learn" />
-
-`Hugging Face Transformers` · `OpenAI API` · `LangChain` · `LangGraph` · `LlamaIndex` · `Sentence Transformers`
-
-**Development & automation tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,powershell,vscode&theme=dark" alt="Git, GitHub, Linux, PowerShell, VS Code" />
-
-`Playwright` · `PowerShell` · `Excel Reporting` · `Integration Testing`
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MrStark65&amp;theme=github-compact&amp;hide_border=true&amp;area=true" width="95%" alt="GitHub contribution activity graph" />
 
 </div>
 
-## Selected public repositories
+**Education:** BCA graduate · Pursuing MCA in AI/ML.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [AI-Powered Invoice Extractor](https://github.com/MrStark65/AI-Powered-Invoice-Extractor)
-Document extraction and structured-data workflows.
-
-`Python` `AI` `Document Processing`
-
-</td>
-<td width="50%" valign="top">
-
-### [AI Minesweeper](https://github.com/MrStark65/ai-minesweeper)
-Reasoning, constraint-solving and game logic.
-
-`Algorithms` `Problem Solving`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### [Face Emotion Detection](https://github.com/MrStark65/Face-Emotion-Detection)
-Computer vision and facial-expression recognition experiments.
-
-`Computer Vision` `ML`
-
-</td>
-<td valign="top">
-
-### [Movie Recommendation System](https://github.com/MrStark65/movie_recommended_system)
-Recommendations and data-driven prediction experiments.
-
-`Python` `Machine Learning`
-
-</td>
-</tr>
-</table>
-
-### Other engineering work
-
-`ERSS Operations Dashboard` · `Face Attendance System` · `Network VLAN Auditing` · `SNMP Configuration Automation` · `ANPR Camera Configuration Automation`
-
-*These include workplace projects; source code is not represented as publicly available.*
-
-## Open source · GSoC 2027
-
-Exploring the backend ecosystems of **[PyAirbyte](https://github.com/airbytehq/PyAirbyte)** and **[Meshery](https://github.com/meshery/meshery)** with an emphasis on reproducing bugs, understanding existing architecture, writing focused tests, and contributing maintainable fixes.
-
-[**See my public pull requests →**](https://github.com/pulls?q=is%3Apr+author%3AMrStark65)
-
-<sub>Exploration or issue investigation does not imply accepted or merged contributions.</sub>
-
-## GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MrStark65&theme=github-compact&hide_border=true&area=true" width="95%" alt="GitHub contribution activity graph generated from public activity" />
-
-</div>
-
-<details>
-<summary><b>Engineering principles</b></summary>
-
-- **Reliability first:** define failure modes, retries, and recovery paths.
-- **Make systems observable:** logs, health checks, meaningful error reporting.
-- **Automate repeatable work:** reduce manual changes and produce auditable results.
-- **Keep learning:** read source, reproduce bugs, test changes, welcome review.
-
-</details>
+**Engineering principles:** Reliability first. Make systems observable. Automate repeatable work. Test edge cases and welcome review.
 
 ---
 
@@ -205,6 +87,6 @@ Exploring the backend ecosystems of **[PyAirbyte](https://github.com/airbytehq/P
 
 **Build carefully. Test edge cases. Keep improving.**
 
-<sub>Confidential endpoints, internal network details, credentials, employee data, and proprietary source code are intentionally omitted.</sub>
+<sub>Original pixel-art illustrations · Public-safe engineering portfolio</sub>
 
 </div>
