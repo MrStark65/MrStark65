@@ -2,8 +2,6 @@
 
 <img src="assets/pixel-workshop/hero.svg" width="800" alt="Lakshay Singh — a detailed pixel-art developer workshop at dusk" />
 
-# Lakshay Singh
-
 **Software Engineer · Backend Development · Systems Integration · Applied AI**
 
 I build dependable software, automate repetitive work, and contribute to open source.
@@ -12,7 +10,7 @@ I build dependable software, automate repetitive work, and contribute to open so
 
 </div>
 
-## 01 / The city — engineering experience
+<h2><img src="assets/pixel-workshop/title-experience.svg" width="800" alt="01 / CITY SYSTEMS" /></h2>
 
 <img src="assets/pixel-workshop/experience.svg" width="800" alt="A pixel-art city skyline and engineering control room" />
 
@@ -29,7 +27,7 @@ My work spans backend services, enterprise integrations, operational automation,
 
 The ERSS development dashboard and worker service are operational; live incident processing and end-to-end failover validation remain pending. Workplace source code and sensitive infrastructure details are not published here.
 
-## 02 / The workshop — technical toolkit
+<h2><img src="assets/pixel-workshop/title-toolkit.svg" width="800" alt="02 / TECHNICAL TOOLKIT" /></h2>
 
 <img src="assets/pixel-workshop/toolkit.svg" width="800" alt="Custom pixel-art technology icons for Python, FastAPI, C sharp, .NET, SQL, PostgreSQL, Git, GitHub, Linux, PyTorch, pandas and NumPy" />
 
@@ -41,7 +39,7 @@ The ERSS development dashboard and worker service are operational; live incident
 
 **Engineering tools:** Git · GitHub · Linux · PowerShell · Playwright · Integration testing
 
-## 03 / The lab — selected public projects
+<h2><img src="assets/pixel-workshop/title-projects.svg" width="800" alt="03 / THE LAB" /></h2>
 
 <img src="assets/pixel-workshop/projects.svg" width="800" alt="A pixel-art laboratory with servers and illuminated computer screens" />
 
@@ -52,7 +50,7 @@ The ERSS development dashboard and worker service are operational; live incident
 | [Face Emotion Detection](https://github.com/MrStark65/Face-Emotion-Detection) | Computer vision and facial-expression recognition |
 | [Movie Recommendation System](https://github.com/MrStark65/movie_recommended_system) | Data-driven recommendations and ML experiments |
 
-## 04 / The town — open source
+<h2><img src="assets/pixel-workshop/title-community.svg" width="800" alt="04 / OPEN SOURCE" /></h2>
 
 <img src="assets/pixel-workshop/community.svg" width="800" alt="A warm pixel-art community marketplace" />
 
@@ -67,7 +65,7 @@ Two merged contributions that reflect how I like to work: reproduce the issue, u
 
 [Browse all my public PRs](https://github.com/pulls?q=is%3Apr+author%3AMrStark65)
 
-## 05 / Field notes — activity & learning
+<h2><img src="assets/pixel-workshop/title-activity.svg" width="800" alt="05 / FIELD NOTES" /></h2>
 
 <img src="assets/pixel-workshop/activity.svg" width="800" alt="A pixel-art terminal with decorative activity lights, not actual contribution statistics" />
 
@@ -87,6 +85,6 @@ Two merged contributions that reflect how I like to work: reproduce the issue, u
 
 **Build carefully. Test edge cases. Keep improving.**
 
-<sub>Original pixel-art illustrations · Public-safe engineering portfolio</sub>
+<sub>Original pixel-art illustrations and looping animations · Public-safe engineering portfolio</sub>
 
 </div>
