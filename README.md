@@ -1,21 +1,21 @@
 <div align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/engineering-mobile.svg">
-    <img src="./assets/engineering-hero.svg" width="100%" alt="Lakshay Singh, software engineer working on backend systems, applied AI and open source. A blue BMW M4-inspired coupe under moving lights.">
+    <source media="(max-width: 600px)" srcset="./assets/motorsport/garage-mobile.svg">
+    <img src="./assets/motorsport/garage.svg" width="100%" alt="Lakshay Singh, software engineer working on backend systems and applied AI. A blue BMW M4 in a garage with animated lights and a rev counter.">
   </picture>
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lakshay-singh-2a7755276/"><b>LinkedIn</b></a> &nbsp; / &nbsp;
-  <a href="https://github.com/MrStark65?tab=repositories"><b>Repositories</b></a> &nbsp; / &nbsp;
-  <a href="https://github.com/search?q=is%3Apr+author%3AMrStark65+is%3Apublic&amp;type=pullrequests"><b>Pull requests</b></a>
+  <a href="https://www.linkedin.com/in/lakshay-singh-2a7755276/"><img src="./assets/motorsport/nav-linkedin.svg" width="32%" alt="LinkedIn"></a>
+  <a href="https://github.com/MrStark65?tab=repositories"><img src="./assets/motorsport/nav-repositories.svg" width="32%" alt="Repositories"></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3AMrStark65+is%3Apublic&amp;type=pullrequests"><img src="./assets/motorsport/nav-prs.svg" width="32%" alt="Pull requests"></a>
 </p>
 
 I’m a software engineer at **NEC India** and an MCA student specializing in AI and machine learning. I build backend services that can recover from database outages and dropped connections.
 
-## <img src="./assets/apex.svg" width="35" alt=""> Open source
+## <img src="./assets/motorsport/title-open-source.svg" width="253" alt="Open source">
 
-<img src="./assets/pull-request-circuit.svg" width="100%" alt="My pull request workflow follows four stages. Reproduce the bug, patch it, test it and submit for review.">
+<img src="./assets/motorsport/circuit.svg" width="100%" alt="My pull request workflow follows four stages. Reproduce the bug, patch it, test it and submit for review.">
 
 **Merged**
 
@@ -30,15 +30,15 @@ I’m a software engineer at **NEC India** and an MCA student specializing in AI
 
 <sub>PR status as of 18 December 2026 · <a href="https://github.com/fossasia/voxbento/pulls?q=is%3Apr+author%3AMrStark65">Latest VoxBento activity</a></sub>
 
-## <img src="./assets/apex.svg" width="35" alt=""> Engineering at NEC India
+## <img src="./assets/motorsport/title-experience.svg" width="231" alt="Experience">
 
-**Delhi Safe City Project**
+**NEC India · Delhi Safe City Project**
 
 - **Backend services** · I build .NET workers that process incidents through queues and connect enterprise systems through APIs.
 - **Operator attendance** · I developed a face verification app with liveness checks that records attendance offline and syncs when connectivity returns.
 - **Automation** · I use Python to automate network audits, device configuration and reporting.
 
-## <img src="./assets/apex.svg" width="35" alt=""> Selected projects
+## <img src="./assets/motorsport/title-projects.svg" width="208" alt="Projects">
 
 | Project | What it does |
 | :--- | :--- |
@@ -47,7 +47,7 @@ I’m a software engineer at **NEC India** and an MCA student specializing in AI
 | [**AI Task Allocator**](https://github.com/MrStark65/ai-task-allocator) | Matches tasks to employees by skill, location and priority. |
 | [**AI Minesweeper**](https://github.com/MrStark65/ai-minesweeper) | Uses constraints to identify safe moves and explain the reasoning behind them. |
 
-## <img src="./assets/apex.svg" width="35" alt=""> Toolkit
+## <img src="./assets/motorsport/title-toolkit.svg" width="188" alt="Toolkit">
 
 **Backend** &nbsp; Python · FastAPI · C# · .NET · REST APIs · SignalR<br>
 **Data and messaging** &nbsp; SQL Server · PostgreSQL · RabbitMQ<br>
@@ -59,7 +59,6 @@ I’m studying system design and contributing to open source as I prepare for **
 ---
 
 <p align="center">
-  I’m a BMW fan. Both animations are drawn in SVG.<br>
-  <a href="https://github.com/MrStark65/MrStark65/blob/main/assets/engineering-hero.svg?plain=1">Explore the coupe</a> &nbsp; / &nbsp;
-  <a href="https://github.com/MrStark65/MrStark65/blob/main/assets/pull-request-circuit.svg?plain=1">Explore the circuit</a>
+  <a href="https://github.com/MrStark65/MrStark65/blob/main/assets/motorsport/garage.svg?plain=1">BMW M4 banner source</a> &nbsp; / &nbsp;
+  <a href="https://github.com/MrStark65/MrStark65/blob/main/assets/motorsport/circuit.svg?plain=1">Circuit source</a>
 </p>

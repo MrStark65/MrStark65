@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="242" height="46" viewBox="0 0 242 46" role="img"><title>Toolkit</title>
+<defs><linearGradient id="bar"><stop stop-color="#090f18"/><stop offset="1" stop-color="#182436"/></linearGradient></defs>
+<path fill="url(#bar)" d="M0 0H221L199 46H0Z"/>
+<path d="M226 0H233L211 46H204Z" fill="#1e80ea"/>
+<path d="M237 0H241L219 46H215Z" fill="#ed2043"/>
+<g transform="translate(8 13) scale(1.0000)"><path d="M10 0H19L9 20H0Z" fill="#29bcff"/><path d="M21 0H30L20 20H11Z" fill="#1756fb"/><path d="M32 0H41L31 20H22Z" fill="#ff2043"/></g><g aria-label="Toolkit" transform="translate(62.25 13.00) skewX(-12) scale(0.30594 0.33333)" fill="#f2f6fa" fill-rule="evenodd"><path transform="translate(0 0)" d="M0 0H62V15H40V60H22V15H0Z"/><path transform="translate(69 0)" d="M18 0H48Q66 0 66 18V42Q66 60 48 60H18Q0 60 0 42V18Q0 0 18 0ZM23 15Q18 15 18 20V40Q18 45 23 45H43Q48 45 48 40V20Q48 15 43 15Z"/><path transform="translate(142 0)" d="M18 0H48Q66 0 66 18V42Q66 60 48 60H18Q0 60 0 42V18Q0 0 18 0ZM23 15Q18 15 18 20V40Q18 45 23 45H43Q48 45 48 40V20Q48 15 43 15Z"/><path transform="translate(215 0)" d="M0 0H18V45H56V60H0Z"/><path transform="translate(278 0)" d="M0 0H18V23H27L45 0H66L42 29L66 60H44L27 37H18V60H0Z"/><path transform="translate(351 0)" d="M0 0H18V60H0Z"/><path transform="translate(376 0)" d="M0 0H62V15H40V60H22V15H0Z"/></g>
+
+</svg>

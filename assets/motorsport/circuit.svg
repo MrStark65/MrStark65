@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+  <title id="title">My open-source workflow</title>
+  <desc id="desc">A blue coupe follows the circuit from reproducing a bug to patching, testing, and code review.</desc>
+  <style>
+    .moving{display:none}
+    @media(prefers-reduced-motion:no-preference){.moving{display:inline}.parked{display:none}}
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="220" rx="16"/></clipPath>
+    <linearGradient id="night" x2="1" y2=".08"><stop stop-color="#060910"/><stop offset=".45" stop-color="#0d1728"/><stop offset="1" stop-color="#060811"/></linearGradient>
+    <linearGradient id="paint" x2="0" y2="1"><stop stop-color="#578eff"/><stop offset=".15" stop-color="#0845c5"/><stop offset=".37" stop-color="#57baff"/><stop offset=".58" stop-color="#0074f4"/><stop offset=".88" stop-color="#003897"/><stop offset="1" stop-color="#4484fe"/></linearGradient>
+    <linearGradient id="head"><stop stop-color="#f9de77" stop-opacity=".67"/><stop offset="1" stop-color="#fff6bf" stop-opacity="0"/></linearGradient>
+    <linearGradient id="tail"><stop stop-color="#f9003e" stop-opacity="0"/><stop offset="1" stop-color="#ff3a46" stop-opacity=".8"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#47cffa"/><stop offset=".36" stop-color="#1e8bff"/><stop offset=".65" stop-color="#295ffc"/><stop offset=".89" stop-color="#ff3454"/></linearGradient>
+    <pattern id="checks" patternUnits="userSpaceOnUse" width="14" height="14"><path d="M0 0H14V14H0Z" fill="#141c2b"/><path fill="#e9eff7" d="M0 0H7V7H0ZM7 7H14V14H7Z"/></pattern>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M0 30V0H30" fill="none" stroke="#859abb" opacity=".12"/></pattern>
+    <path id="lap" d="M-95 148H14C76 148 63 92 151 92H223C294 92 283 143 353 143H422C522 143 470 47 565 47C621 47 606 108 681 108H747C826 108 810 164 875 164C943 164 919 99 1011 99H1295"/>
+    <g id="car">
+      <path fill="url(#head)" d="M24-10L99-21V-2L24-5ZM24 10L99 21V2L24 5Z"/>
+      <path fill="url(#tail)" d="M-24-11H-112L-108-7H-24ZM-24 11H-112L-108 7H-24Z"/>
+      <path fill="#010613" d="M-24-14H24V14H-24Z"/>
+      <path fill="url(#paint)" d="M-25-11Q-22-15-13-14L-3-12H9L14-14Q24-14 27-9Q30 0 27 9Q24 14 14 14L9 12H-3L-13 14Q-22 15-25 11Z" stroke="#a9d6ff" stroke-width="1"/>
+      <path d="M4-11L13-10Q16 0 13 10L4 11Q7 0 4-11M-12-9L-17-11V11L-12 9ZM-10-11L3-10V-8L-10-9ZM-10 11L3 10V8L-10 9Z" fill="#060d1b"/>
+      <path d="M-12-8H3V8H-12Z" fill="#0b182d"/>
+      <path d="M-12-5H4V-3H-12ZM15-5H27V-3H15Z" fill="#e9edf7"/><path d="M-12-3H4V0H-12ZM15-3H27V0H15Z" fill="#f9203d"/>
+      <path d="M5-10L4-16L8-16L10-11ZM5 10L4 16L8 16L10 11Z" fill="#1575ee"/>
+      <path d="M23-11L27-5M23 11L27 5" stroke="#ffeb85" stroke-width="3"/>
+      <path d="M-24-12V-5M-24 12V5" stroke="#ff3246" stroke-width="3"/>
+      <path d="M-22-15V15" stroke="#010819" stroke-width="2.8"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="220" fill="url(#night)"/>
+    <rect width="1200" height="220" fill="url(#grid)"/>
+    <g transform="skewX(-26)" opacity=".16">
+      <path d="M6 0H40V220H6ZM1176 0H1210V220H1176Z" fill="#1faeff"/>
+      <path d="M45 0H79V220H45ZM1215 0H1249V220H1215Z" fill="#114fff"/>
+      <path d="M84 0H118V220H84ZM1254 0H1288V220H1254Z" fill="#ff123a"/>
+    </g>
+    <g fill="none">
+      <use xlink:href="#lap" stroke="#030914" stroke-width="59"/>
+      <use xlink:href="#lap" stroke="url(#accent)" stroke-width="51"/>
+      <use xlink:href="#lap" stroke="#233248" stroke-width="46"/>
+      <use xlink:href="#lap" stroke="#161d28" stroke-width="37"/>
+      <use xlink:href="#lap" stroke="#7b8fab" stroke-width="1.5" stroke-dasharray="10 15" opacity=".55"/>
+      <g stroke-width="5"><path stroke="#e51e3f" d="M48 114Q77 70 129 68M258 78C298 90 300 118 339 118M515 34C549 11 601 12 622 45M799 164C840 199 904 201 936 161M962 86Q987 74 1018 74"/>
+      </g>
+      <path stroke="#eaf3ff" stroke-dasharray="10 10" stroke-width="5" d="M48 114Q77 70 129 68M258 78C298 90 300 118 339 118M515 34C549 11 601 12 622 45M799 164C840 199 904 201 936 161M962 86Q987 74 1018 74"/>
+    </g>
+    <path fill="url(#checks)" d="M1106 77H1134V121H1106Z"/>
+    <g stroke-width="2" fill="none">
+      <path d="M177 55V79" stroke="#4cdcff"/><path d="M388 155V177" stroke="#3aaaff"/><path d="M717 65V96" stroke="#659bff"/><path d="M1021 110V145" stroke="#ff4667"/>
+    </g>
+    <g fill="#060c17" stroke-width="4">
+      <circle cx="177" cy="80" r="6" stroke="#4cdcff"/><circle cx="388" cy="155" r="6" stroke="#3aaaff"/><circle cx="717" cy="96" r="6" stroke="#659bff"/><circle cx="1021" cy="111" r="6" stroke="#ff4667"/>
+    </g>
+<g aria-label="Reproduce" transform="translate(73.66 16.00) skewX(-12) scale(0.35940 0.41667)" fill="#f1f6ff" fill-rule="evenodd"><path transform="translate(0 0)" d="M0 0H45Q61 0 61 16V23Q61 35 49 39L64 60H43L30 41H18V60H0ZM18 15V27H39Q43 27 43 23V19Q43 15 39 15Z"/><path transform="translate(70 0)" d="M0 0H56V14H18V23H51V36H18V46H56V60H0Z"/><path transform="translate(132 0)" d="M0 0H45Q61 0 61 16V26Q61 42 45 42H18V60H0ZM18 15V27H39Q43 27 43 23V19Q43 15 39 15Z"/><path transform="translate(199 0)" d="M0 0H45Q61 0 61 16V23Q61 35 49 39L64 60H43L30 41H18V60H0ZM18 15V27H39Q43 27 43 23V19Q43 15 39 15Z"/><path transform="translate(269 0)" d="M18 0H48Q66 0 66 18V42Q66 60 48 60H18Q0 60 0 42V18Q0 0 18 0ZM23 15Q18 15 18 20V40Q18 45 23 45H43Q48 45 48 40V20Q48 15 43 15Z"/><path transform="translate(341 0)" d="M0 0H45Q64 0 64 19V41Q64 60 45 60H0ZM18 15V45H40Q46 45 46 39V21Q46 15 40 15Z"/><path transform="translate(411 0)" d="M0 0H18V39Q18 45 24 45H40Q46 45 46 39V0H64V42Q64 60 46 60H18Q0 60 0 42Z"/><path transform="translate(481 0)" d="M58 15H23Q18 15 18 20V40Q18 45 23 45H58V60H17Q0 60 0 43V17Q0 0 17 0H58Z"/><path transform="translate(545 0)" d="M0 0H56V14H18V23H51V36H18V46H56V60H0Z"/></g>
+<g aria-label="Patch" transform="translate(332.16 182.00) skewX(-12) scale(0.34615 0.41667)" fill="#f1f6ff" fill-rule="evenodd"><path transform="translate(0 0)" d="M0 0H45Q61 0 61 16V26Q61 42 45 42H18V60H0ZM18 15V27H39Q43 27 43 23V19Q43 15 39 15Z"/><path transform="translate(67 0)" d="M0 60L23 0H47L70 60H51L47 49H23L19 60ZM28 36H42L35 15Z"/><path transform="translate(143 0)" d="M0 0H62V15H40V60H22V15H0Z"/><path transform="translate(211 0)" d="M58 15H23Q18 15 18 20V40Q18 45 23 45H58V60H17Q0 60 0 43V17Q0 0 17 0H58Z"/><path transform="translate(275 0)" d="M0 0H18V22H45V0H63V60H45V38H18V60H0Z"/></g>
+<g aria-label="Test" transform="translate(670.16 29.00) skewX(-12) scale(0.38224 0.41667)" fill="#f1f6ff" fill-rule="evenodd"><path transform="translate(0 0)" d="M0 0H62V15H40V60H22V15H0Z"/><path transform="translate(68 0)" d="M0 0H56V14H18V23H51V36H18V46H56V60H0Z"/><path transform="translate(130 0)" d="M60 15H21Q18 15 18 18V20Q18 23 21 23H46Q61 23 61 37V45Q61 60 45 60H0V45H40Q43 45 43 42V40Q43 37 40 37H15Q0 37 0 23V15Q0 0 16 0H60Z"/><path transform="translate(197 0)" d="M0 0H62V15H40V60H22V15H0Z"/></g>
+<g aria-label="Review" transform="translate(954.16 151.00) skewX(-12) scale(0.36198 0.41667)" fill="#f1f6ff" fill-rule="evenodd"><path transform="translate(0 0)" d="M0 0H45Q61 0 61 16V23Q61 35 49 39L64 60H43L30 41H18V60H0ZM18 15V27H39Q43 27 43 23V19Q43 15 39 15Z"/><path transform="translate(70 0)" d="M0 0H56V14H18V23H51V36H18V46H56V60H0Z"/><path transform="translate(132 0)" d="M0 0H19L34.5 43L50 0H69L46 60H23Z"/><path transform="translate(207 0)" d="M0 0H18V60H0Z"/><path transform="translate(231 0)" d="M0 0H56V14H18V23H51V36H18V46H56V60H0Z"/><path transform="translate(293 0)" d="M0 0H18L25 39L36 0H55L66 39L73 0H91L77 60H56L45.5 26L35 60H14Z"/></g>
+    <use xlink:href="#car" class="parked" transform="translate(1072 99)"/>
+    <!-- Share the road's centreline so that the car always follows its bends. -->
+    <g class="moving">
+      <use xlink:href="#car"/>
+      <animateMotion dur="7s" rotate="auto" repeatCount="indefinite" begin="-1.45s">
+        <mpath xlink:href="#lap"/>
+      </animateMotion>
+    </g>
+  </g>
+</svg>

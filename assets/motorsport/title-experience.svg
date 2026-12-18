@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="298" height="46" viewBox="0 0 298 46" role="img"><title>Experience</title>
+<defs><linearGradient id="bar"><stop stop-color="#090f18"/><stop offset="1" stop-color="#182436"/></linearGradient></defs>
+<path fill="url(#bar)" d="M0 0H277L255 46H0Z"/>
+<path d="M282 0H289L267 46H260Z" fill="#1e80ea"/>
+<path d="M293 0H297L275 46H271Z" fill="#ed2043"/>
+<g transform="translate(8 13) scale(1.0000)"><path d="M10 0H19L9 20H0Z" fill="#29bcff"/><path d="M21 0H30L20 20H11Z" fill="#1756fb"/><path d="M32 0H41L31 20H22Z" fill="#ff2043"/></g><g aria-label="Experience" transform="translate(62.25 13.00) skewX(-12) scale(0.30498 0.33333)" fill="#f2f6fa" fill-rule="evenodd"><path transform="translate(0 0)" d="M0 0H56V14H18V23H51V36H18V46H56V60H0Z"/><path transform="translate(63 0)" d="M0 0H22L33.5 17L45 0H67L45 29L67 60H45L33.5 42L22 60H0L22 29Z"/><path transform="translate(137 0)" d="M0 0H45Q61 0 61 16V26Q61 42 45 42H18V60H0ZM18 15V27H39Q43 27 43 23V19Q43 15 39 15Z"/><path transform="translate(205 0)" d="M0 0H56V14H18V23H51V36H18V46H56V60H0Z"/><path transform="translate(268 0)" d="M0 0H45Q61 0 61 16V23Q61 35 49 39L64 60H43L30 41H18V60H0ZM18 15V27H39Q43 27 43 23V19Q43 15 39 15Z"/><path transform="translate(339 0)" d="M0 0H18V60H0Z"/><path transform="translate(364 0)" d="M0 0H56V14H18V23H51V36H18V46H56V60H0Z"/><path transform="translate(427 0)" d="M0 0H22L50 35V0H68V60H46L18 25V60H0Z"/><path transform="translate(502 0)" d="M58 15H23Q18 15 18 20V40Q18 45 23 45H58V60H17Q0 60 0 43V17Q0 0 17 0H58Z"/><path transform="translate(567 0)" d="M0 0H56V14H18V23H51V36H18V46H56V60H0Z"/></g>
+
+</svg>
