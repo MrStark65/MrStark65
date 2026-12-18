@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" aria-labelledby="title desc">
+<title id="title">Lakshay Singh — Software engineer</title><desc id="desc">Animated abstract circuit with an orbiting gradient and moving data signals.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081426"/><stop offset=".54" stop-color="#141d39"/><stop offset="1" stop-color="#231638"/></linearGradient>
+  <linearGradient id="color"><stop stop-color="#67e8f9"/><stop offset=".48" stop-color="#a78bfa"/><stop offset="1" stop-color="#ff80b5"/></linearGradient>
+  <linearGradient id="track"><stop stop-color="#35e6d0" stop-opacity=".1"/><stop offset=".5" stop-color="#35e6d0"/><stop offset="1" stop-color="#826eff" stop-opacity=".15"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#7364ff" stop-opacity=".32"/><stop offset="1" stop-color="#7364ff" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9baedf" stroke-opacity=".07"/></pattern>
+  <clipPath id="clip"><rect width="960" height="292" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="960" height="292" fill="url(#bg)"/>
+<rect width="960" height="292" fill="url(#grid)"/>
+<circle cx="769" cy="146" r="210" fill="url(#halo)"/>
+<g stroke="#5875ab" stroke-opacity=".36" fill="none">
+  <path d="M510 48H629L666 85H719M510 100H615L653 138H681M514 224H629L666 187H719M875 48H918V96M875 241H918V193"/>
+  <path d="M566 145H674M859 145H960" stroke-dasharray="4 6"/>
+</g>
+<g fill="#67e8f9">
+  <circle r="4" opacity=".96"><animateMotion path="M510 48H629L666 85H719" dur="3.8s" repeatCount="indefinite"/></circle>
+  <circle r="4" fill="#d8b4fe"><animateMotion path="M514 224H629L666 187H719" dur="4.7s" repeatCount="indefinite"/></circle>
+  <circle r="3.5" fill="#f9a8d4"><animateMotion path="M859 145H960" dur="2.1s" repeatCount="indefinite"/></circle>
+</g>
+<g transform="translate(779 145)">
+  <circle r="112" fill="none" stroke="#59678a" stroke-opacity=".36" stroke-width="1"/>
+  <circle r="91" fill="none" stroke="#8c91bf" stroke-opacity=".42" stroke-dasharray="2 7"/>
+  <g>
+    <circle r="103" fill="none" stroke="url(#color)" stroke-width="7" stroke-linecap="round" stroke-dasharray="148 499"/>
+    <circle r="103" fill="none" stroke="#65e6c9" stroke-width="3" stroke-linecap="round" stroke-dasharray="66 581" stroke-dashoffset="-285"/>
+    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="15s" repeatCount="indefinite"/>
+  </g>
+  <circle r="77" fill="#101c31" stroke="#818cf8" stroke-width="1.5"/>
+  <circle r="67" fill="none" stroke="#5969ad" stroke-opacity=".5"/>
+  <rect x="-40" y="-40" width="80" height="80" rx="16" fill="#20294b" stroke="#93c5fd"/>
+  <path d="M-24-13L-38 0-24 13M24-13L38 0 24 13M9-24L-9 24" fill="none" stroke="url(#color)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#c4b5fd"><circle cx="0" cy="-91" r="3"/><circle cx="91" cy="0" r="3"/><circle cx="0" cy="91" r="3"/><circle cx="-91" cy="0" r="3"/></g>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="44" y="58" fill="#a9b8d5" font-size="13" font-weight="700" letter-spacing="2.4">SOFTWARE ENGINEER</text>
+  <text x="40" y="124" font-weight="700" font-size="56" fill="#f8fafc">Lakshay</text>
+  <text x="40" y="186" font-weight="700" font-size="63" fill="url(#color)">Singh.</text>
+  <text x="44" y="221" font-size="18" fill="#d5dff3">Backend systems · Applied AI · Open source</text>
+  <rect x="44" y="246" width="10" height="10" rx="5" fill="#5eead4"><animate attributeName="opacity" values="1;.35;1" dur="2.8s" repeatCount="indefinite"/></rect>
+  <text x="63" y="255" font-size="13" fill="#9cebdc" font-weight="600">Building reliable systems</text>
+</g>
+</g>
+</svg>
