@@ -15,7 +15,7 @@ I’m a software engineer at **NEC India** and an MCA student specializing in AI
 
 ## <img src="./assets/apex.svg" width="35" alt=""> Open source
 
-<img src="./assets/contribution-flow.svg" width="100%" alt="My pull request workflow follows four stages. Reproduce the bug, patch it, test it and submit for review.">
+<img src="./assets/contribution-flow.svg?v=2" width="100%" alt="My pull request workflow follows four stages. Reproduce the bug, patch it, test it and submit for review.">
 
 **Merged**
 
