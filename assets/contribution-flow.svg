@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="238" viewBox="0 0 960 238" role="img" aria-labelledby="title desc">
+<title id="title">Open-source engineering workflow</title><desc id="desc">Animated signals pass through reproduce, patch, test and review stages. Merged contributions and open pull requests are separate outcomes.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10172c"/><stop offset="1" stop-color="#171528"/></linearGradient><linearGradient id="line"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f9a8d4"/></linearGradient></defs>
+<rect width="960" height="238" rx="20" fill="url(#bg)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="24" y="32" font-size="19" font-weight="700" fill="#f8fafc">From bug to contribution</text>
+<text x="24" y="53" font-size="12" fill="#a1a9c4">Reproduce reliably, change carefully, verify with regression tests.</text>
+<path d="M104 113H753" stroke="#435378" stroke-width="3" stroke-linecap="round"/>
+<path d="M104 113H753" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-dasharray="34 130">
+ <animate attributeName="stroke-dashoffset" from="164" to="0" dur="4s" repeatCount="indefinite"/>
+</path>
+<path d="M753 113H777Q790 113 790 100V86Q790 72 805 72H824" fill="none" stroke="#54d9ac" stroke-width="2.5"/>
+<path d="M753 113H777Q790 113 790 126V145Q790 158 805 158H824" fill="none" stroke="#f6be75" stroke-width="2.5"/>
+<g text-anchor="middle" font-weight="600" font-size="15">
+<g transform="translate(101 113)">
+<circle r="34" fill="#1b2440" stroke="#67e8f9" stroke-width="1.5"/>
+<g color="#67e8f9"><circle r="12" fill="none" stroke="currentColor" stroke-width="3"/><path d="M9 9l12 12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></g>
+<circle r="40" fill="none" stroke="#67e8f9" stroke-opacity=".18"><animate attributeName="stroke-opacity" values=".12;.65;.12" dur="4s" begin="0s" repeatCount="indefinite"/></circle>
+<text y="66" fill="#f1f5ff">Reproduce</text><text y="84" fill="#9faac6" font-size="12" font-weight="400">Find the failure</text>
+</g><g transform="translate(315 113)">
+<circle r="34" fill="#1b2440" stroke="#a5b4fc" stroke-width="1.5"/>
+<g color="#a5b4fc"><path d="M-19 0l10-10M-19 0l10 10M19 0L9-10M19 0L9 10M5-15L-5 15" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></g>
+<circle r="40" fill="none" stroke="#a5b4fc" stroke-opacity=".18"><animate attributeName="stroke-opacity" values=".12;.65;.12" dur="4s" begin="0.48s" repeatCount="indefinite"/></circle>
+<text y="66" fill="#f1f5ff">Patch</text><text y="84" fill="#9faac6" font-size="12" font-weight="400">Fix the root cause</text>
+</g><g transform="translate(529 113)">
+<circle r="34" fill="#1b2440" stroke="#c4b5fd" stroke-width="1.5"/>
+<g color="#c4b5fd"><rect x="-15" y="-15" width="30" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M-8 0l5 5L8-7" stroke="currentColor" fill="none" stroke-width="3"/></g>
+<circle r="40" fill="none" stroke="#c4b5fd" stroke-opacity=".18"><animate attributeName="stroke-opacity" values=".12;.65;.12" dur="4s" begin="0.96s" repeatCount="indefinite"/></circle>
+<text y="66" fill="#f1f5ff">Test</text><text y="84" fill="#9faac6" font-size="12" font-weight="400">Verify regression</text>
+</g><g transform="translate(743 113)">
+<circle r="34" fill="#1b2440" stroke="#f9a8d4" stroke-width="1.5"/>
+<g color="#f9a8d4"><circle cx="-10" cy="-12" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="-10" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="13" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M-10-8V8M13 8V-3Q13-12 5-12H0" fill="none" stroke="currentColor" stroke-width="2.5"/></g>
+<circle r="40" fill="none" stroke="#f9a8d4" stroke-opacity=".18"><animate attributeName="stroke-opacity" values=".12;.65;.12" dur="4s" begin="1.44s" repeatCount="indefinite"/></circle>
+<text y="66" fill="#f1f5ff">Review</text><text y="84" fill="#9faac6" font-size="12" font-weight="400">Submit upstream</text>
+</g>
+</g>
+<g font-size="11" font-weight="700">
+<rect x="824" y="56" width="122" height="32" rx="8" fill="#10362f"/><circle cx="837" cy="72" r="4" fill="#6ee7b7"/><text x="848" y="76" fill="#a7f3d0">MERGED</text>
+<rect x="824" y="142" width="122" height="32" rx="8" fill="#3d3028"/><circle cx="837" cy="158" r="4" fill="#fbbf77"/><text x="848" y="162" fill="#fed7aa">OPEN PR</text>
+</g>
+</g></svg>
