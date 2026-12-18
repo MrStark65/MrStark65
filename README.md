@@ -1,77 +1,65 @@
 <div align="center">
-
-<img src="./assets/engineering-hero.svg" width="100%" alt="Lakshay Singh — Software Engineer. Backend systems, applied AI and open source.">
-
-[LinkedIn](https://www.linkedin.com/in/lakshay-singh-2a7755276/) &nbsp;·&nbsp; [Repositories](https://github.com/MrStark65?tab=repositories) &nbsp;·&nbsp; [Pull Requests](https://github.com/pulls?q=is%3Apr+author%3AMrStark65)
-
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/engineering-mobile.svg">
+    <img src="./assets/engineering-hero.svg" width="100%" alt="Lakshay Singh, software engineer working on backend systems, applied AI and open source. A blue BMW M4-inspired coupe under moving lights.">
+  </picture>
 </div>
 
-I build backend services, integrate enterprise systems and automate repeatable work. I'm a software engineer at **NEC India**, pursuing my MCA in AI/ML and contributing to open-source projects.
+<p align="center">
+  <a href="https://www.linkedin.com/in/lakshay-singh-2a7755276/"><b>LinkedIn</b></a> &nbsp; / &nbsp;
+  <a href="https://github.com/MrStark65?tab=repositories"><b>Repositories</b></a> &nbsp; / &nbsp;
+  <a href="https://github.com/search?q=is%3Apr+author%3AMrStark65+is%3Apublic&amp;type=pullrequests"><b>Pull requests</b></a>
+</p>
 
-## Open-source engineering
+I’m a software engineer at **NEC India** and an MCA student specializing in AI and machine learning. I build backend services that can recover from database outages and dropped connections.
 
-<img src="./assets/contribution-flow.svg" width="100%" alt="Contribution workflow: reproduce, patch, test, review, merge or open pull request.">
+## <img src="./assets/apex.svg" width="35" alt=""> Open source
 
-### 🟢 Merged contributions
+<img src="./assets/contribution-flow.svg" width="100%" alt="My pull request workflow follows four stages. Reproduce the bug, patch it, test it and submit for review.">
 
-| Project | What changed |
+**Merged**
+
+- [**InvenTree #13446**](https://github.com/inventree/InvenTree/pull/13446) · Fixed a Django filter so report and label templates regain their model choices after the database recovers, without restarting the app.
+- [**FOSSASIA VoxBento #1543**](https://github.com/fossasia/voxbento/pull/1543) · Used HTTPX MockTransport so booth deletion tests can run without a live MediaMTX server.
+
+**Open in VoxBento**
+
+- [**#1587**](https://github.com/fossasia/voxbento/pull/1587) · Split listening time across UTC hours when polling resumes after an outage.
+- [**#1580**](https://github.com/fossasia/voxbento/pull/1580) · Keep transcripts aligned with the exact lines an AI meeting report analyzed, even when timestamps match.
+- [**#1578**](https://github.com/fossasia/voxbento/pull/1578) · Keep reading FFmpeg progress after a log message contains invalid UTF-8.
+
+<sub>PR status as of 18 December 2026 · <a href="https://github.com/fossasia/voxbento/pulls?q=is%3Apr+author%3AMrStark65">Latest VoxBento activity</a></sub>
+
+## <img src="./assets/apex.svg" width="35" alt=""> Engineering at NEC India
+
+**Delhi Safe City Project**
+
+- **Backend services** · I build .NET workers that process incidents through queues and connect enterprise systems through APIs.
+- **Operator attendance** · I developed a face verification app with liveness checks that records attendance offline and syncs when connectivity returns.
+- **Automation** · I use Python to automate network audits, device configuration and reporting.
+
+## <img src="./assets/apex.svg" width="35" alt=""> Selected projects
+
+| Project | What it does |
 | :--- | :--- |
-| **InvenTree** &nbsp; [#13446](https://github.com/inventree/InvenTree/pull/13446) | Restored report and label template model choices after database recovery. Added regression coverage for the affected endpoints. |
-| **FOSSASIA · VoxBento** &nbsp; [#1543](https://github.com/fossasia/voxbento/pull/1543) | Isolated booth deletion route tests from live MediaMTX requests using HTTPX MockTransport. |
+| [**SentinelOps AI**](https://github.com/MrStark65/AMAZON-NOVA-SUBMISSION-LAKSHAY_SINGH_-SentinelOps) | Monitors cloud infrastructure and flags anomalies. An Amazon Nova hackathon prototype with a mock demo mode. |
+| [**Invoice Extractor**](https://github.com/MrStark65/AI-Powered-Invoice-Extractor) | Processes invoice PDFs asynchronously and lets users correct extracted fields before exporting them. |
+| [**AI Task Allocator**](https://github.com/MrStark65/ai-task-allocator) | Matches tasks to employees by skill, location and priority. |
+| [**AI Minesweeper**](https://github.com/MrStark65/ai-minesweeper) | Uses constraints to identify safe moves and explain the reasoning behind them. |
 
-### 🟠 Open pull requests
+## <img src="./assets/apex.svg" width="35" alt=""> Toolkit
 
-| Project | What I'm improving |
-| :--- | :--- |
-| **VoxBento** &nbsp; [#1587](https://github.com/fossasia/voxbento/pull/1587) | Attribute listening usage to the correct UTC hour when polling recovers. |
-| **VoxBento** &nbsp; [#1580](https://github.com/fossasia/voxbento/pull/1580) | Preserve the exact transcript segment cutoff used by AI meeting reports. |
-| **VoxBento** &nbsp; [#1578](https://github.com/fossasia/voxbento/pull/1578) | Keep FFmpeg progress monitoring working after malformed UTF-8 diagnostics. |
+**Backend** &nbsp; Python · FastAPI · C# · .NET · REST APIs · SignalR<br>
+**Data and messaging** &nbsp; SQL Server · PostgreSQL · RabbitMQ<br>
+**Applied AI** &nbsp; PyTorch · scikit-learn · Computer vision · Hugging Face · LangGraph<br>
+**Tools** &nbsp; Git · Docker · Linux · PowerShell · Integration testing
 
-<sub>Selected contributions · statuses verified 18 December 2026. Visit each PR for its latest status.</sub>
-
-## Experience
-
-**NEC India · Delhi Safe City Project**
-
-| Focus | Engineering work |
-| :--- | :--- |
-| 🔵 Backend | .NET services, REST API integration, queue-based incident processing |
-| 🟣 Systems | Enterprise integrations and operational tooling |
-| 🟢 Computer vision | Face verification, liveness detection and offline attendance synchronization |
-| 🟠 Automation | Python scripts for network audits, configuration and reporting |
-
-<sub>Confidential workplace source and implementation details are omitted.</sub>
-
-## Featured projects
-
-| Project | Description |
-| :--- | :--- |
-| [**SentinelOps AI**](https://github.com/MrStark65/AMAZON-NOVA-SUBMISSION-LAKSHAY_SINGH_-SentinelOps) | Amazon Nova hackathon prototype: cloud monitoring, anomaly detection and AI-assisted remediation. Includes a mock demo mode. |
-| [**AI Invoice Extractor**](https://github.com/MrStark65/AI-Powered-Invoice-Extractor) | Full-stack document processing, asynchronous extraction, editable structured data and export workflows. |
-| [**AI Task Allocator**](https://github.com/MrStark65/ai-task-allocator) | Task allocation based on employee skills, location and priority. |
-| [**AI Minesweeper**](https://github.com/MrStark65/ai-minesweeper) | Reasoning, constraint solving and game logic. |
-
-## Technical toolkit
-
-| | Technologies |
-| :--- | :--- |
-| 🔵 **Backend** | `Python` `FastAPI` `C#` `.NET` `REST APIs` `SignalR` |
-| 🟢 **Data & Messaging** | `SQL Server` `PostgreSQL` `RabbitMQ` |
-| 🟣 **Applied AI** | `PyTorch` `scikit-learn` `Computer Vision` `Hugging Face` `LangGraph` |
-| 🟠 **Engineering** | `Git` `Docker` `Linux` `PowerShell` `Integration Testing` |
-
-## Currently
-
-- 🎓 Pursuing MCA in Artificial Intelligence & Machine Learning.
-- 🛠 Improving backend reliability, architecture and system design.
-- 🌍 Contributing to open source and preparing for GSoC 2027.
+I’m studying system design and contributing to open source as I prepare for **GSoC 2027**.
 
 ---
 
-<div align="center">
-
-**Build thoughtfully. Test rigorously. Improve continuously.**
-
-[Connect on LinkedIn](https://www.linkedin.com/in/lakshay-singh-2a7755276/) · [Explore my work](https://github.com/MrStark65?tab=repositories)
-
-</div>
+<p align="center">
+  I’m a BMW fan. Both animations are drawn in SVG.<br>
+  <a href="https://github.com/MrStark65/MrStark65/blob/main/assets/engineering-hero.svg?plain=1">Explore the coupe</a> &nbsp; / &nbsp;
+  <a href="https://github.com/MrStark65/MrStark65/blob/main/assets/contribution-flow.svg?plain=1">Explore the circuit</a>
+</p>
