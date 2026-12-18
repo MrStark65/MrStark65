@@ -58,10 +58,13 @@
       <text x="177" y="44">Reproduce</text><text x="388" y="204">Patch</text><text x="717" y="54">Test</text><text x="1021" y="174">Review</text>
     </g>
     <use xlink:href="#car" class="parked" transform="translate(1072 99)"/>
+    <!-- Keep the fallback position separate from the car’s local rotation. -->
     <g class="moving" transform="translate(388 143)">
-      <use xlink:href="#car"/>
-      <animateMotion dur="8s" rotate="auto" repeatCount="indefinite" begin="-1.45s"
-        path="M-483 5H-374C-312 5-325-51-237-51H-165C-94-51-105 0-35 0H34C134 0 82-96 177-96C233-96 218-35 293-35H359C438-35 422 21 487 21C555 21 531-44 623-44H907"/>
+      <g>
+        <use xlink:href="#car"/>
+        <animateMotion dur="8s" rotate="auto" repeatCount="indefinite" begin="-1.45s"
+          path="M-483 5H-374C-312 5-325-51-237-51H-165C-94-51-105 0-35 0H34C134 0 82-96 177-96C233-96 218-35 293-35H359C438-35 422 21 487 21C555 21 531-44 623-44H907"/>
+      </g>
     </g>
   </g>
 </svg>
