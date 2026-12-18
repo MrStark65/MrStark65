@@ -1,176 +1,97 @@
 <div align="center">
 
-# MACHINE DISTRICT / LAKSHAY SINGH
+# LAKSHAY SINGH
 
 **Software Engineer · Backend Systems · Applied AI**
 
-[LinkedIn](https://www.linkedin.com/in/lakshay-singh-2a7755276/) · [Public PRs](https://github.com/pulls?q=is%3Apr+author%3AMrStark65) · [Repositories](https://github.com/MrStark65?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/lakshay-singh-2a7755276/) · [Open-source activity](https://github.com/pulls?q=is%3Apr+author%3AMrStark65) · [Repositories](https://github.com/MrStark65?tab=repositories)
 
 </div>
 
 ```text
-█     ██  █  █  ███ █  █  ██  █  █     ███ ███ █  █  ███ █  █
-█    █  █ █ █  █    █  █ █  █ █  █    █     █  ██ █ █    █  █
-█    ████ ██    ██  ████ ████  ██      ██   █  █ ██ █ ██ ████
-█    █  █ █ █     █ █  █ █  █   █        █  █  █  █ █  █ █  █
-████ █  █ █  █ ███  █  █ █  █   █     ███  ███ █  █  ███ █  █
-
-  MACHINE DISTRICT    /    ENGINEERING TERMINAL    /    INDIA
-
-  ·      · .  ▄██▄                   ·▄██▄           . ·
-     ░     .   ▓▓          .        ·  ▓▓            .         .
- . ▄██▄        ▓▓           .   .      ▓▓          ░
-    ▓▓         ▓▓      . ·     ·   ▄▄▄▄▓▓▄▄    ..▄██▄          ·
-    ▓▓     ▄▄▄▄▓▓▄▄  ·    ·       .░░░░▓▓░░  ·    ▓▓
-    ▓▓  ·  ░░░░▓▓░░  ·           · ░▪░░▓▓░░       ▓▓    ┌──────┐
-  . ▓▓     ░▪░░▓▓░░        ·       ░░░░▓▓░░  ▄▄▄▄▄▓▓▄▄▄   │  ·
- ▄▄▄▓▓▄▄▄▄ ░░░░░░░░   .   ·        ░▪░░▪░░░  ░░░░░▓▓░░░   │
- ░░░▓▓░░░░ ░▪░░▪░░░  ▄▄▄▄▄▄▄▄▄▄▄▄  ░░░░░░░░  ░▪░░▪▓▓▪░░ ·▄▼▄▄▄▄▄▄
- ░▪░░▪░░▪░ ░░░░░░░░  ░░█▄▄▄▄▄▄▄▄▄▄▄▄█░░▪░░░  ░░░░░▓▓░░░  ░░░░░░░░
- ░░░░░░░░░ ░▪░░▪░░░  ░▪██▣  ▣  ▣  ▣██░░░░░░  ░▪░░▪░░▪░░  ░▪░░▪░░░
- ░▪░░▪░░▪░ ░░░░░░░░  ░░█▒▒▒▒▒▒▒▒▒▒▒▒█░░▪░░░  ░░░░░░░░░░  ░░░░░░░░
- ░░░░░░░░░ ░▪░░▪░░░  ░▪██████████████░░░░░░  ░▪░░▪░░▪░░  ░▪░░▪░░░
-▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀●        ●▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
-══════════════════════════════════════════════════════════════════
-▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░▓░
-▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+┌── PIXEL ENGINEERING WORLD ─────────────┐
+│                                        │
+│    ▄██▄        ▄▄▄▄▄        ▄▄▄        │
+│    █▣▣█        █▪▪▪█       ▐█▣█▌       │
+│    ▀██▀        █▪▪▪█        ▀█▀        │
+│   ▄████▄       █▪▪▪█       ▄▀ ▀▄       │
+│   ▀█  █▀       ▀▀▀▀▀      ▀     ▀      │
+│    ▀  ▀           │           │        │
+│  ░░░░░░░░░░░░░░░░░┴░░░░░░░░░░░░░░░░░░  │
+│  ENGINEER      SERVER       AI CORE    │
+└────────────────────────────────────────┘
 ```
 
-**SELECT A SECTOR**  
-[01 / Control room](#01--control-room) · [02 / Inventory](#02--inventory) · [03 / Research lab](#03--research-lab) · [04 / Open source](#04--open-source) · [05 / Field notes](#05--field-notes)
+<div align="center">
 
-## 01 / CONTROL ROOM
+[⚒ Engineering](#engineering)　·　[◆ Open Source](#open-source)　·　[▣ Build Lab](#build-lab)　·　[▦ Inventory](#inventory)
 
-> **NEC India · Delhi Safe City Project**  
-> Backend services, enterprise integrations, operational automation and applied computer vision.
+</div>
+
+I build backend services, automate operational workflows and explore how AI can solve real engineering problems. Currently working at **NEC India** and pursuing an **MCA in Artificial Intelligence & Machine Learning**.
+
+## Engineering
+
+**NEC India · Delhi Safe City Project**
+
+| Module | What I work on |
+| :--- | :--- |
+| `▣ BACKEND` | C#/.NET worker services, API integrations, incident processing and queue-based workflows |
+| `▣ INTEGRATION` | Enterprise security platform integrations and operational tooling |
+| `▣ VISION` | Face verification, liveness detection and offline-synchronized attendance systems |
+| `▣ AUTOMATION` | Python scripts for network audits, configuration workflows and reporting |
+
+Workplace source code and confidential implementation details are not published.
+
+## Open Source
 
 ```text
- ┌─────────┐      ┌───────────┐      ┌─────────────┐
- │  INPUT  ├─────►│  PROCESS  ├─────►│   OUTPUT    │
- │  ▪ ▪ ▪  │      │  ▒▒▒▒▒▒   │      │   ▣ ▣ ▣     │
- └─────────┘      └─────┬─────┘      └─────────────┘
-                        ▼
-                  ┌───────────┐
-                  │   RETRY   │
-                  │ MONITOR   │
-                  └───────────┘
+  [ FIND BUG ] ── [ PATCH ] ── [ TEST ] ── ◆ MERGED
 ```
 
-<details open>
-<summary><b>▣ MODULE 01 / Backend & reliability</b></summary>
+| Project | Contribution | Status |
+| :--- | :--- | :--- |
+| **InvenTree** | [#13446](https://github.com/inventree/InvenTree/pull/13446) — Restore template model choices after database recovery | `◆ MERGED` |
+| **FOSSASIA · VoxBento** | [#1543](https://github.com/fossasia/voxbento/pull/1543) — Isolate route tests from live MediaMTX requests | `◆ MERGED` |
 
-ERSS integration platform, Windows worker services, durable queues, retries, idempotency, health checks and diagnostics.
+[Browse all my public pull requests](https://github.com/pulls?q=is%3Apr+author%3AMrStark65)
 
-</details>
-<details>
-<summary><b>▣ MODULE 02 / Systems integration</b></summary>
+## Build Lab
 
-Genetec Mission Control, WebSDK, CAD and enterprise service connectivity.
+| Project | Description |
+| :--- | :--- |
+| **[▣ SentinelOps AI](https://github.com/MrStark65/AMAZON-NOVA-SUBMISSION-LAKSHAY_SINGH_-SentinelOps)** | Amazon Nova hackathon prototype for cloud monitoring, anomaly detection and AI-assisted remediation. Supports mock responses for offline demos. |
+| **[▣ Invoice Extractor](https://github.com/MrStark65/AI-Powered-Invoice-Extractor)** | Full-stack invoice extraction, async processing, editable structured data and export workflows. |
+| **[▣ AI Task Allocator](https://github.com/MrStark65/ai-task-allocator)** | Streamlit application matching tasks to employees using skills, location and priority. |
+| **[▣ AI Minesweeper](https://github.com/MrStark65/ai-minesweeper)** | An exploration of reasoning, constraint solving and game logic. |
 
-</details>
-<details>
-<summary><b>▣ MODULE 03 / Face attendance</b></summary>
+## Inventory
 
-Production-deployed face check-in/out application with liveness verification, administration and offline synchronization.
+| ⚒ Backend | ▦ Data & infrastructure |
+| :--- | :--- |
+| Python · FastAPI | SQL Server · PostgreSQL |
+| C# · .NET | RabbitMQ · Git |
+| REST APIs · SignalR | Linux · PowerShell |
 
-</details>
-<details>
-<summary><b>▣ MODULE 04 / Infrastructure automation</b></summary>
+| ◆ Applied AI | ▣ Engineering |
+| :--- | :--- |
+| Computer vision | System integration |
+| PyTorch · scikit-learn | Integration testing |
+| Hugging Face · LangGraph | Operational automation |
 
-Python network audits, Excel reporting and browser-driven camera configuration.
+## Current Quests
 
-</details>
-
-> **Engineering status:** ERSS live incident processing and end-to-end failover validation remain pending. Confidential details and workplace source code are omitted.
-
-## 02 / INVENTORY
-
-```text
- ╔══════════════════════════════════════════════════╗
- ║ ▣ BACKEND             ▣ DATA                     ║
- ║ ──────────────────    ──────────────────         ║
- ║ Python   FastAPI      PostgreSQL   SQL Server    ║
- ║ C#       .NET         pandas       NumPy         ║
- ║                                                  ║
- ║ ▣ APPLIED AI          ▣ ENGINEERING              ║
- ║ ──────────────────    ──────────────────         ║
- ║ PyTorch  scikit-learn Git          GitHub        ║
- ║ LLMs     LangGraph    Linux        PowerShell    ║
- ╚══════════════════════════════════════════════════╝
-```
-
-<details>
-<summary><b>Inspect backend equipment</b></summary>
-
-REST APIs · Pydantic · SignalR · Windows Services · Integration testing
-
-</details>
-<details>
-<summary><b>Inspect AI and automation equipment</b></summary>
-
-Hugging Face · LangChain · LangGraph · Playwright · Excel reporting
-
-</details>
-
-## 03 / RESEARCH LAB
-
-> **PUBLIC PROJECTS / SELECT A MODULE**
-
-**[▣ AI-Powered Invoice Extractor →](https://github.com/MrStark65/AI-Powered-Invoice-Extractor)**  
-Document extraction and structured-data workflows.  
-`Python` `AI` `Document processing`
-
-**[▣ AI Minesweeper →](https://github.com/MrStark65/ai-minesweeper)**  
-Reasoning, constraint solving and game logic.  
-`Algorithms` `Problem solving`
-
-**[▣ Face Emotion Detection →](https://github.com/MrStark65/Face-Emotion-Detection)**  
-Computer vision and facial-expression recognition.  
-`Computer vision` `ML`
-
-**[▣ Movie Recommendation System →](https://github.com/MrStark65/movie_recommended_system)**  
-Data-driven recommendations and machine-learning experiments.  
-`Python` `Machine learning`
-
-## 04 / OPEN SOURCE
-
-```text
-  ISSUE FOUND ──► FIX IMPLEMENTED ──► TEST ──► MERGED
-      ▣                 ▣              ▣        ◆
-```
-
-> **◆ MERGED / InvenTree**  
-> [#13446 — Fix report and label template model type choices after database recovery](https://github.com/inventree/InvenTree/pull/13446)
-
-> **◆ MERGED / FOSSASIA · VoxBento**  
-> [#1543 — Isolate booth deletion route tests from live MediaMTX requests](https://github.com/fossasia/voxbento/pull/1543)
-
-[View all public pull requests →](https://github.com/pulls?q=is%3Apr+author%3AMrStark65)
-
-## 05 / FIELD NOTES
-
-```text
- $ current_focus
-
- [■] BCA graduate
- [~] MCA in AI/ML
- [~] Backend reliability & applied AI
- [~] GSoC 2027 preparation
- [~] Sustained open-source contribution
-
- $ _
-```
-
-Reliability first. Make systems observable. Automate repeatable work. Test edge cases and welcome review.
-
-[Public contribution activity →](https://github.com/MrStark65#year-link-2026) · [Interactive portfolio source →](./index.html)
+- `[■]` BCA graduate
+- `[◩]` MCA — Artificial Intelligence & Machine Learning
+- `[◩]` Backend reliability and system design
+- `[◩]` GSoC 2027 preparation and open-source contributions
 
 ---
 
 <div align="center">
 
-**BUILD / TEST / IMPROVE**
+`BUILD ▪ TEST ▪ IMPROVE`
 
-Machine District · Native Markdown and Unicode artwork · No embedded images
+**[GitHub](https://github.com/MrStark65) · [LinkedIn](https://www.linkedin.com/in/lakshay-singh-2a7755276/)**
 
 </div>
