@@ -15,7 +15,7 @@ I’m a software engineer at **NEC India** and an MCA student specializing in AI
 
 ## <img src="./assets/apex.svg" width="35" alt=""> Open source
 
-<img src="./assets/contribution-flow.svg?v=2" width="100%" alt="My pull request workflow follows four stages. Reproduce the bug, patch it, test it and submit for review.">
+<img src="./assets/pull-request-circuit.svg" width="100%" alt="My pull request workflow follows four stages. Reproduce the bug, patch it, test it and submit for review.">
 
 **Merged**
 
@@ -61,5 +61,5 @@ I’m studying system design and contributing to open source as I prepare for **
 <p align="center">
   I’m a BMW fan. Both animations are drawn in SVG.<br>
   <a href="https://github.com/MrStark65/MrStark65/blob/main/assets/engineering-hero.svg?plain=1">Explore the coupe</a> &nbsp; / &nbsp;
-  <a href="https://github.com/MrStark65/MrStark65/blob/main/assets/contribution-flow.svg?plain=1">Explore the circuit</a>
+  <a href="https://github.com/MrStark65/MrStark65/blob/main/assets/pull-request-circuit.svg?plain=1">Explore the circuit</a>
 </p>

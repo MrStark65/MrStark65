@@ -2,8 +2,8 @@
   <title id="title">My open-source workflow</title>
   <desc id="desc">A blue coupe follows the circuit from reproducing a bug to patching, testing, and code review.</desc>
   <style>
-    .parked{display:none}
-    @media(prefers-reduced-motion:reduce){.moving{display:none}.parked{display:inline}}
+    .moving{display:none}
+    @media(prefers-reduced-motion:no-preference){.moving{display:inline}.parked{display:none}}
   </style>
   <defs>
     <clipPath id="frame"><rect width="1200" height="220" rx="16"/></clipPath>
@@ -58,13 +58,12 @@
       <text x="177" y="44">Reproduce</text><text x="388" y="204">Patch</text><text x="717" y="54">Test</text><text x="1021" y="174">Review</text>
     </g>
     <use xlink:href="#car" class="parked" transform="translate(1072 99)"/>
-    <!-- Keep the fallback position separate from the car’s local rotation. -->
-    <g class="moving" transform="translate(388 143)">
-      <g>
-        <use xlink:href="#car"/>
-        <animateMotion dur="8s" rotate="auto" repeatCount="indefinite" begin="-1.45s"
-          path="M-483 5H-374C-312 5-325-51-237-51H-165C-94-51-105 0-35 0H34C134 0 82-96 177-96C233-96 218-35 293-35H359C438-35 422 21 487 21C555 21 531-44 623-44H907"/>
-      </g>
+    <!-- Share the road's centreline so that the car always follows its bends. -->
+    <g class="moving">
+      <use xlink:href="#car"/>
+      <animateMotion dur="8s" rotate="auto" repeatCount="indefinite" begin="-1.45s">
+        <mpath xlink:href="#lap"/>
+      </animateMotion>
     </g>
   </g>
 </svg>
